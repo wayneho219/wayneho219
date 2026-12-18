@@ -11,7 +11,6 @@ Working on a **Root of Trust for the STM32MP215F-DK**. The goal is for the Corte
 - **[meta-wayne](https://github.com/wayneho219/meta-wayne)**: my Yocto layer for the STM32MP215F-DK, with device tree patches for the user LEDs and an SHT30 sensor on I2C1
 - **[mysht30](https://github.com/wayneho219/mysht30)**: a Linux I2C driver for the Sensirion SHT30 temperature/humidity sensor, exposing readings through sysfs
 - **[ledctl](https://github.com/wayneho219/ledctl)**: a C command-line tool for driving LEDs through the kernel LED class (`/sys/class/leds`)
-- **[stm32mp215f_notes](https://github.com/wayneho219/stm32mp215f_notes)**: my study notes on C, ARM, TrustZone and Yocto, written alongside the hands-on work
 
 ### Research
 
