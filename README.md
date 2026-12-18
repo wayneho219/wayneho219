@@ -4,7 +4,7 @@ Master's student at National Taipei University of Technology (NTUT), working tow
 
 ### Now
 
-Working on a **Root of Trust for the STM32MP215F-DK**. The goal is for the Cortex-M33 to hold the Cortex-A35 in reset, verify its firmware signature (SHA-256 + ECDSA-P256), and release it only if the check passes, with the keys kept on the M33 secure side where the A35 can't read them. Rollback protection and secure storage come after that. → [stm32mp215f](https://github.com/wayneho219/stm32mp215f)
+Working on a **Root of Trust for the STM32MP215F-DK**. The goal is for the Cortex-M33 to hold the Cortex-A35 in reset, verify its firmware signature (SHA-256 + ECDSA-P256), and release it only if the check passes, with the keys kept on the M33 secure side where the A35 can't read them. Rollback protection and secure storage come after that.
 
 ### Embedded
 
